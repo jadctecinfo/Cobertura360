@@ -1,0 +1,61 @@
+﻿:root {
+  /* Superficies inspiradas en dashboard limpio de precisión */
+  --bg-canvas: #f2f5fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f7f9fc;
+  --bg-input: #f4f6f9;
+
+  /* Barra lateral esmeralda técnico */
+  --sidebar-bg: #145336;
+  --sidebar-dark: #0e3d27;
+  --sidebar-active: rgba(255, 255, 255, 0.16);
+  --sidebar-hover: rgba(255, 255, 255, 0.09);
+  --sidebar-text: rgba(255, 255, 255, 0.82);
+  --sidebar-text-active: #ffffff;
+
+  /* Tintas */
+  --ink-primary: #14201a;
+  --ink-secondary: #495a51;
+  --ink-muted: #76877e;
+
+  /* Acentos */
+  --accent: #145336;
+  --accent-hover: #0e3d27;
+  --accent-soft: #e6f2ec;
+  --accent-border: #b8d8c8;
+  --accent-chart: #2563eb;
+  --accent-teal: #0f766e;
+
+  /* Bordes y sombras suaves */
+  --border-soft: #e6ebf2;
+  --border-card: #dce3ec;
+
+  /* Etiquetas de protocolo */
+  --tag-asp-bg: #e0f2fe;
+  --tag-asp-fg: #0369a1;
+  --tag-efi-bg: #dcfce7;
+  --tag-efi-fg: #15803d;
+  --tag-fit-bg: #fef3c7;
+  --tag-fit-fg: #b45309;
+  --tag-dia-bg: #ede9fe;
+  --tag-dia-fg: #6d28d9;
+
+  /* Alertas */
+  --alert-err-bg: #fef2f2;
+  --alert-err-fg: #b91c1c;
+  --alert-err-bd: #fecaca;
+  --alert-ok-bg: #f0fdf4;
+  --alert-ok-fg: #15803d;
+  --alert-ok-bd: #bbf7d0;
+
+  /* Tipografía */
+  --font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  /* Geometría */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-card: 0 4px 20px rgba(20, 32, 26, 0.04);
+  --shadow-shell: 0 20px 50px rgba(20, 32, 26, 0.08);
+}

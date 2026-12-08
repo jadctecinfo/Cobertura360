@@ -1,0 +1,43 @@
+:root {
+  --bg-page: #f4f6f5;
+  --bg-panel: #ffffff;
+  --bg-tint: #f8faf9;
+  --bg-chip: #edf2ef;
+
+  --ink-strong: #132019;
+  --ink-body: #394b42;
+  --ink-muted: #687a71;
+
+  --accent-main: #165b3c;
+  --accent-dark: #0f422b;
+  --accent-light: #e6f2ec;
+
+  --line-soft: #dde5e0;
+  --line-mid: #c3d0c8;
+
+  --badge-asp-bg: #e0f2fe;
+  --badge-asp-fg: #0369a1;
+  --badge-efi-bg: #dcfce7;
+  --badge-efi-fg: #15803d;
+  --badge-fit-bg: #fef3c7;
+  --badge-fit-fg: #b45309;
+  --badge-dia-bg: #ede9fe;
+  --badge-dia-fg: #6d28d9;
+
+  --err-bg: #fef2f2;
+  --err-fg: #b91c1c;
+  --err-line: #fecaca;
+
+  --ok-bg: #f0fdf4;
+  --ok-fg: #15803d;
+  --ok-line: #bbf7d0;
+
+  --font-ui: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-code: Consolas, "Cascadia Code", monospace;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+
+  --shadow-card: 0 1px 3px rgba(19, 32, 25, 0.05), 0 6px 16px rgba(19, 32, 25, 0.04);
+}
